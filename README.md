@@ -248,14 +248,16 @@ huggingface-cli download tomyuanyucheng/spmind --repo-type dataset --local-dir d
 If you find SP-Mind useful, please cite our paper:
 
 ```bibtex
-@misc{yuan2026spmindautonomousreasoningagent,
-      title={SP-Mind: An Autonomous Reasoning Agent for Spatial Proteomics Analysis},
-      author={Yucheng Yuan and Yuanfeng Ji and Zhongxiao Li and Ruijiang Li},
-      year={2026},
-      eprint={2606.24235},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2606.24235},
+@InProceedings{pmlr-v306-yuan26b,
+  title = {{SP}-Mind: An Autonomous Reasoning Agent for Spatial Proteomics Analysis},
+  author = {Yuan, Yucheng and Ji, Yuanfeng and Li, Zhongxiao and Li, Ruijiang},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = {151849--151872},
+  year = {2026},
+  volume = {306},
+  series = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/yuan26b.html}
 }
 ```
 
