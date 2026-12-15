@@ -34,7 +34,7 @@ The SP-Bench and cell annotation datasets are hosted on
 pip install huggingface_hub
 
 # Download the full dataset
-huggingface-cli download tomyuanyucheng/spmind --repo-type dataset --local-dir data
+hf download tomyuanyucheng/spmind --repo-type dataset --local-dir data
 ```
 
 After download the `data/` directory will contain:
@@ -97,7 +97,7 @@ pipeline executed successfully:
 ```bash
 # Run a single SP-Bench task
 python run_agent.py "Generate the illumination correction profiles for the 10 cycles \
-  of raw OME-TIFF images located in data/spbench_dataset/illumination_input/ folder. \
+  of raw OME-TIFF images located in data/illumination_input/ folder. \
   All resulting flat-field and dark-field profiles should be stored in output/illumination/ \
   folder for use in the subsequent stitching step."
 ```
