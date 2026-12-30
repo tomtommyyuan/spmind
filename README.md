@@ -238,7 +238,7 @@ The SP-Bench and cell annotation datasets are hosted on
 [Hugging Face](https://huggingface.co/datasets/tomyuanyucheng/spmind):
 
 ```bash
-huggingface-cli download tomyuanyucheng/spmind --repo-type dataset --local-dir data
+hf download tomyuanyucheng/spmind --repo-type dataset --local-dir data
 ```
 
 <br>
